@@ -1,0 +1,35 @@
+--==================================
+-- PREMIUM HUB LOADER
+-- BY PREMIUMHUB01
+--==================================
+
+local AllowedGames = {
+    [126884695634066] = true -- Grow a Garden
+}
+
+-- CHECK GAME
+if not AllowedGames[game.PlaceId] then
+    warn("[Premium Hub] Game tidak didukung!")
+    return
+end
+
+print("[Premium Hub] Game terdeteksi!")
+
+-- GITHUB RAW
+local URL = "https://raw.githubusercontent.com/PremiumHub01/Premium-Hub-/refs/heads/main/Premium%20Hub.lua"
+
+-- LOAD SCRIPT
+local Success, ErrorMessage = pcall(function()
+    local Source = game:HttpGet(URL)
+
+    assert(Source and #Source > 0, "File GitHub kosong")
+
+    local Script = loadstring(Source)
+    assert(Script, "Gagal memuat Lua")
+
+    Script()
+end)
+
+if not Success then
+    warn("[Premium Hub] Error: " .. tostring(ErrorMessage))
+end
