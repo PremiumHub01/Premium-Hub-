@@ -16,7 +16,7 @@ end
 print("[Premium Hub] Game terdeteksi!")
 
 -- GITHUB RAW
-local URL = "https://raw.githubusercontent.com/PremiumHub01/Premium-Hub-/refs/heads/main/Premium.lua"
+local URL = "https://raw.githubusercontent.com/PremiumHub01/Premium-Hub-/refs/heads/main/Premium%20Hub2.lua"
 
 -- LOAD SCRIPT
 local Success, ErrorMessage = pcall(function()
